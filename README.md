@@ -115,7 +115,6 @@ const vihara = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ViharaPahasara&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%" />
 </p>
 
- SNAKE ANIMATION: uncomment after setting up the workflow (see snake.yml) 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ViharaPahasara/ViharaPahasara/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
